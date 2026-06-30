@@ -24,10 +24,10 @@ No configuration needed. Just install and run.
 
 ```bash
 # One-line install
-curl -fsSL https://raw.githubusercontent.com/YOUR_USERNAME/srvctl/main/install.sh | bash
+curl -fsSL https://raw.githubusercontent.com/amir-armaniya/srvctl/main/install.sh | bash
 
 # Or manual install
-git clone https://github.com/YOUR_USERNAME/srvctl.git
+git clone https://github.com/amir-armaniya/srvctl.git
 cd srvctl
 chmod +x srvctl
 cp srvctl ~/.local/bin/srvctl
